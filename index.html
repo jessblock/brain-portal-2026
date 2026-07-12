@@ -1,267 +1,270 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brain Inovação - Instituto de Ciência e Tecnologia</title>
-    <meta name="description" content="Somos um Instituto de Ciência e Tecnologia que une ideias disruptivas a ações. Exploramos o novo. Criamos o futuro. Feito agora.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brain Inovação — Instituto de Ciência e Tecnologia</title>
+  <meta name="description" content="Brain é um Instituto de Ciência e Tecnologia que une ideias disruptivas a ações. Atuamos em IoT, 5G, Digital e Cloud/Edge.">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
-    <!-- =========================================
-         HEADER: NAVEGAÇÃO GLOBAL
-         ========================================= -->
-    <header class="site-header" role="banner">
-        <div class="container">
-            <div class="brand-header">
-                <!-- Logo Brain (monocromático branco) -->
-                <a href="index.html" aria-label="Brain Inovação - Página Inicial">
-                    <img src="assets/brain-logo-white.png" alt="Brain" class="site-logo">
-                </a>
-                <nav class="nav-links" role="navigation" aria-label="Navegação principal">
-                    <a href="index.html" class="active">Home</a>
-                    <a href="solutions.html">Solutions</a>
-                    <a href="careers.html">Carreiras</a>
-                </nav>
-                <div class="menu-toggle" aria-label="Abrir menu de navegação" role="button" tabindex="0">
-                    <span></span><span></span><span></span>
-                </div>
-            </div>
-            <div style="margin-left: auto; display: flex; gap: 15px; align-items: center;">
-                <a href="solutions.html" class="btn btn-sm btn-outline">CONSULTORIA</a>
-                <a href="careers.html" class="btn btn-sm btn-green">VAGAS</a>
-            </div>
+<!-- ====== HEADER ====== -->
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" aria-label="Brain Inovação - Página Inicial">
+      <img src="assets/brain-logo-fullcolor.png" alt="Brain Inovação" class="logo-img" width="180" height="48">
+    </a>
+    <nav class="main-nav" role="navigation" aria-label="Navegação principal">
+      <a href="index.html" class="active">Home</a>
+      <a href="solutions.html">Soluções</a>
+      <a href="careers.html">Carreiras</a>
+      <a href="#contato" class="nav-cta">Fale Conosco</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu" onclick="document.querySelector('.main-nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <!-- ====== HERO - STORYTELLING: O INÍCIO ====== -->
+  <section class="hero hero-home" aria-label="Apresentação do Brain">
+    <img src="assets/cabos-entrelacados.png" alt="" class="decorative-lines" aria-hidden="true">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="hero-tag">Instituto de Ciência e Tecnologia</p>
+          <h1><span class="text-gradient">Inovação que transforma</span> negócios em realidade</h1>
+          <p class="hero-lead">
+            O Brain nasceu da Algar Telecom com um propósito claro: conectar o Brasil à inovação. Como Instituto de Ciência e Tecnologia, unimos pesquisa aplicada, ecossistemas de startups e tecnologia de ponta para gerar impacto real na economia.
+          </p>
+          <div class="hero-ctas">
+            <a href="solutions.html" class="btn btn-primary btn-glow">Conheça nossas soluções</a>
+            <a href="careers.html" class="btn btn-secondary">Venha trabalhar conosco</a>
+          </div>
         </div>
-    </header>
-
-    <!-- =========================================
-         MAIN CONTENT
-         ========================================= -->
-    <main id="main-content">
-
-        <!-- 1. HERO SECTION: Hub de Conteúdo Vivo -->
-        <section class="section-hero" aria-labelledby="hero-heading">
-            <div class="keyvisual-decoration keyvisual-top-right"></div>
-            <div class="container">
-                <div class="col-2">
-                    <span class="section-label">Centro de Inovação em Negócios Digitais</span>
-                    <h1 id="hero-heading">
-                        Somos um Instituto de Ciência e Tecnologia que une ideias disruptivas a ações.
-                    </h1>
-                    <p style="font-size: 22px; color: var(--cinza-claro); max-width: 600px;">
-                        Somos movidos pelo desconhecido. Pela curiosidade insaciável de criar e viver o que ainda não existe. Porque acreditamos que nossa mente não tem limites.
-                    </p>
-                    <div style="margin-top: 30px; display: flex; gap: 16px; flex-wrap: wrap;">
-                        <a href="solutions.html" class="btn btn-primary btn-lg">TRANSFORMAR MEU NEGÓCIO</a>
-                        <a href="careers.html" class="btn btn-outline btn-lg">TRABALHE CONOSCO</a>
-                    </div>
-                </div>
-
-                <div class="col-1" style="display: flex; align-items: center; justify-content: center;">
-                    <!-- Wireframe Container para o Vídeo Manifesto -->
-                    <div class="wireframe-container" role="button" aria-label="Assistir ao Vídeo Manifesto: O Futuro é Feito Agora" tabindex="0">
-                        <div class="videotalk-placeholder"></div>
-                        <div class="play-icon" aria-hidden="true">▶</div>
-                        <p class="wireframe-label">VÍDEO MANIFESTO</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 2. BLOCO INSTITUCIONAL: Pilares do Ecossistema -->
-        <section class="section section-alt" aria-labelledby="ecosystem-heading">
-            <div class="container">
-                <div class="col-3" style="text-align: center; margin-bottom: 50px;">
-                    <span class="section-label">O Ecossistema Brain</span>
-                    <h2 id="ecosystem-heading">4 frentes que moldam a revolução digital</h2>
-                    <p style="max-width: 700px; margin: 0 auto; color: var(--cinza-claro);">
-                        No Brain, não estamos aqui apenas para seguir o caminho. Estamos aqui para construí-lo. Conheça os 4 pilares que formam o nosso ecossistema de inovação.
-                    </p>
-                </div>
-
-                <!-- Consultoria (Consulting) -->
-                <div class="col-1">
-                    <div class="card card-blue">
-                        <div style="width: 50px; height: 50px; border-radius: 10px; background: var(--azul-institucional); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-size: 24px;">
-                            <span aria-hidden="true">⚡</span>
-                        </div>
-                        <h3>CONSULTING</h3>
-                        <p style="color: var(--cinza-claro); font-size: var(--font-size-sm);">
-                            Da ideação à escala, transformamos ideias em resultados de negócio para grandes empresas.
-                        </p>
-                        <ul class="scan-list">
-                            <li><strong>Estratégia de Inovação:</strong> mapeamento de tendências e roadmap tecnológico.</li>
-                            <li><strong>Governança Ágil:</strong> OKRs, VMO e papéis definidos para alta performance.</li>
-                            <li><strong>Desenvolvimento de Produtos:</strong> IoT, 5G, Cloud e Edge Computing.</li>
-                        </ul>
-                        <a href="solutions.html" class="btn btn-sm btn-outline" style="width: 100%; margin-top: 10px;">CONHECER SERVIÇOS</a>
-                    </div>
-                </div>
-
-                <!-- Treinamento (Training) -->
-                <div class="col-1">
-                    <div class="card card-green">
-                        <div style="width: 50px; height: 50px; border-radius: 10px; background: var(--verde-tech); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-size: 24px; color: var(--bg-global);">
-                            <span aria-hidden="true">🎓</span>
-                        </div>
-                        <h3>TRAINING</h3>
-                        <p style="color: var(--cinza-claro); font-size: var(--font-size-sm);">
-                            Preparamos pessoas e mentalidades para o futuro dos negócios com metodologias ágeis e imersivas.
-                        </p>
-                        <ul class="scan-list">
-                            <li><strong>Imersão Ágil:</strong> capacitação prática em Scrum, Kanban e Design Thinking.</li>
-                            <li><strong>Intraempreendedorismo:</strong> programas internos de inovação para equipes.</li>
-                            <li><strong>Capacitação Tecnológica:</strong> laboratórios de IoT, Cloud e dados.</li>
-                        </ul>
-                        <a href="solutions.html" class="btn btn-sm btn-outline" style="width: 100%; margin-top: 10px;">VER PROGRAMAS</a>
-                    </div>
-                </div>
-
-                <!-- Laboratórios (Lab) -->
-                <div class="col-1">
-                    <div class="card card-yellow">
-                        <div style="width: 50px; height: 50px; border-radius: 10px; background: var(--amarelo-destaque); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-size: 24px; color: var(--bg-global);">
-                            <span aria-hidden="true">🔬</span>
-                        </div>
-                        <h3>LAB</h3>
-                        <p style="color: var(--cinza-claro); font-size: var(--font-size-sm);">
-                            Onde a ciência encontra a prática. Prototipagem rápida e validação de soluções reais.
-                        </p>
-                        <ul class="scan-list">
-                            <li><strong>Pesquisa em IoT e 5G:</strong> testes de conectividade e automação.</li>
-                            <li><strong>Prototipagem Rápida:</strong> do conceito ao MVP em semanas.</li>
-                            <li><strong>Validação de Ideias:</strong> open innovation com parceiros e startups.</li>
-                        </ul>
-                        <a href="solutions.html" class="btn btn-sm btn-outline" style="width: 100%; margin-top: 10px;">EXPLORAR LABS</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. SEÇÃO: Verticais de Inovação -->
-        <section class="section" aria-labelledby="verticals-heading">
-            <div class="container">
-                <div class="col-3" style="margin-bottom: 50px;">
-                    <span class="section-label">Onde atuamos</span>
-                    <h2 id="verticals-heading">5 verticais que transformamos</h2>
-                    <p style="color: var(--cinza-claro);">
-                        Atuamos com o desenvolvimento de soluções inovadoras em 4 grandes temas tecnológicos: IoT, 5G, Digital e Cloud/Edge Computing.
-                    </p>
-                </div>
-
-                <div class="col-1">
-                    <div class="card">
-                        <h4 style="color: var(--verde-tech);">AGRONEGÓCIO</h4>
-                        <p style="font-size: var(--font-size-sm); color: var(--cinza-claro);">
-                            O campo também merece inteligência. Produções mais rentáveis, lavouras conectadas e tecnologias que beneficiam toda a população.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="col-1">
-                    <div class="card">
-                        <h4 style="color: var(--verde-tech);">INDÚSTRIA 4.0</h4>
-                        <p style="font-size: var(--font-size-sm); color: var(--cinza-claro);">
-                            Do escritório ao chão de fábrica. Processos otimizados, automação inteligente e inovação que impulsiona o crescimento do país.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="col-1">
-                    <div class="card">
-                        <h4 style="color: var(--verde-tech);">SAÚDE</h4>
-                        <p style="font-size: var(--font-size-sm); color: var(--cinza-claro);">
-                            Experiências melhores para pacientes, oportunidades para profissionais e valor agregado para prestadores de serviço.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="col-1" style="margin-top: var(--gutter);">
-                    <div class="card">
-                        <h4 style="color: var(--verde-tech);">SMART SPACES</h4>
-                        <p style="font-size: var(--font-size-sm); color: var(--cinza-claro);">
-                            Cidades, casas, fábricas e hospitais inteligentes. Impacto positivo na vida das pessoas em escala.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="col-1" style="margin-top: var(--gutter);">
-                    <div class="card">
-                        <h4 style="color: var(--verde-tech);">SMB</h4>
-                        <p style="font-size: var(--font-size-sm); color: var(--cinza-claro);">
-                            Pequenos e médios negócios também merecem inovação. Soluções acessíveis para empreendedores que querem crescer.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. MANIFESTO (Snippet) -->
-        <section class="section section-alt" style="text-align: center;" aria-labelledby="manifesto-heading">
-            <div class="container">
-                <div class="col-3">
-                    <span class="section-label">Manifesto Brain</span>
-                    <h2 id="manifesto-heading" style="font-size: var(--font-size-2xl);">
-                        Somos movidos pelo desconhecido.
-                    </h2>
-                    <p style="max-width: 650px; margin: 0 auto 20px auto; color: var(--cinza-claro); font-size: var(--font-size-md);">
-                        Pela curiosidade insaciável de criar e viver o que ainda não existe. Porque acreditamos que nossa mente não tem limites. O futuro não é algo distante. Ele é feito agora.
-                    </p>
-                    <a href="#" class="btn btn-primary btn-lg">LER MANIFESTO COMPLETO</a>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- =========================================
-         FOOTER
-         ========================================= -->
-    <footer class="site-footer" role="contentinfo">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <img src="assets/brain-logo-white.png" alt="Brain" class="site-logo">
-                    <p>Centro de Inovação em Negócios Digitais. Parte do Grupo Algar. Fundado em 2017.</p>
-                    <p style="margin-top: 10px; font-size: var(--font-size-xs); color: var(--cinza-medio);">
-                        Escritórios em Uberlândia (MG), São Paulo (SP) e Recife (PE).
-                    </p>
-                </div>
-                <div class="footer-col">
-                    <h4>Verticals</h4>
-                    <ul>
-                        <li><a href="solutions.html">Brain Consulting</a></li>
-                        <li><a href="solutions.html">Brain Training</a></li>
-                        <li><a href="solutions.html">Brain Lab</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Institucional</h4>
-                    <ul>
-                        <li><a href="careers.html">Carreiras</a></li>
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Contato</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Brain Inovação. Todos os direitos reservados. Powered by Algar Telecom.</p>
-            </div>
+        <div class="hero-3d-scene">
+          <img src="assets/icon-iot-3d.png" alt="Inovação tecnológica Brain" class="icon-3d-large" style="width: 300px; height: 300px;" aria-hidden="true">
         </div>
-    </footer>
+      </div>
+    </div>
+  </section>
 
-    <script>
-        // Menu mobile toggle
-        document.querySelector('.menu-toggle').addEventListener('click', function() {
-            document.querySelector('.nav-links').classList.toggle('open');
-        });
-    </script>
+  <!-- ====== NOSSO ECOSSISTEMA - STORYTELLING: OS 3 PILARES ====== -->
+  <section class="section" aria-label="Nosso ecossistema">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>Nosso <span class="text-gradient">Ecossistema</span></h2>
+        <p class="lead-text">Três pilares que formam o motor de inovação do Brain</p>
+      </div>
+      <div class="pillar-grid">
+        <div class="pillar-card glass-card animate-on-scroll">
+          <div class="pillar-number">01</div>
+          <div class="icon-3d-wrapper-lg">
+            <img src="assets/icon-globe-3d.png" alt="Consulting" class="icon-3d-large">
+          </div>
+          <h3>Consulting</h3>
+          <p>Projetos de inovação de ponta a ponta. Mapeamos desafios, desenhamos soluções e acompanhamos a implementação com metodologias ágeis e visão estratégica.</p>
+          <a href="solutions.html" class="pillar-link">Saiba mais &rarr;</a>
+        </div>
+        <div class="pillar-card glass-card animate-on-scroll">
+          <div class="pillar-number">02</div>
+          <div class="icon-3d-wrapper-lg">
+            <img src="assets/icon-digital-3d.png" alt="Training" class="icon-3d-large">
+          </div>
+          <h3>Training</h3>
+          <p>Programas de capacitação em inovação e tecnologia. Formamos profissionais com mentalidade disruptiva, preparados para liderar a transformação digital.</p>
+          <a href="careers.html" class="pillar-link">Saiba mais &rarr;</a>
+        </div>
+        <div class="pillar-card glass-card animate-on-scroll">
+          <div class="pillar-number">03</div>
+          <div class="icon-3d-wrapper-lg">
+            <img src="assets/icon-rocket-3d.png" alt="Lab" class="icon-3d-large">
+          </div>
+          <h3>Lab</h3>
+          <p>Prototipagem rápida e validação de tecnologias emergentes. Nosso laboratório é o espaço onde ideias ganham vida e se tornam soluções escaláveis.</p>
+          <a href="solutions.html" class="pillar-link">Saiba mais &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== VERTICAIS DE NEGÓCIO - STORYTELLING: ONDE ATUAMOS ====== -->
+  <section class="section section-alt" aria-label="Verticais de negócio">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>Verticais de <span class="text-gradient">Negócio</span></h2>
+        <p class="lead-text">Soluções adaptadas para os principais setores da economia brasileira</p>
+      </div>
+      <div class="verticals-layout">
+        <div class="verticals-grid">
+          <div class="vertical-card glass-card animate-on-scroll">
+            <div class="icon-3d-wrapper">
+              <img src="assets/icon-agro-3d.png" alt="Agro" class="icon-3d">
+            </div>
+            <h4>Agro</h4>
+            <p>Tecnologia para o agronegócio: monitoramento, automação e eficiência operacional</p>
+          </div>
+          <div class="vertical-card glass-card animate-on-scroll">
+            <div class="icon-3d-wrapper">
+              <img src="assets/icon-industry-3d.png" alt="Indústria 4.0" class="icon-3d">
+            </div>
+            <h4>Indústria 4.0</h4>
+            <p>Automação industrial, manufatura inteligente e manutenção preditiva</p>
+          </div>
+          <div class="vertical-card glass-card animate-on-scroll">
+            <div class="icon-3d-wrapper">
+              <img src="assets/icon-health-3d.png" alt="Saúde" class="icon-3d">
+            </div>
+            <h4>Saúde</h4>
+            <p>Inovação para o setor de saúde: telemedicina, monitoramento e eficiência</p>
+          </div>
+          <div class="vertical-card glass-card animate-on-scroll">
+            <div class="icon-3d-wrapper">
+              <img src="assets/icon-lightbulb-3d.png" alt="Empreendedorismo" class="icon-3d">
+            </div>
+            <h4>Empreendedorismo</h4>
+            <p>Apoio a PMEs e startups com programas de aceleração e inovação</p>
+          </div>
+          <div class="vertical-card glass-card animate-on-scroll">
+            <div class="icon-3d-wrapper">
+              <img src="assets/icon-space-3d.png" alt="Smart Spaces" class="icon-3d">
+            </div>
+            <h4>Smart Spaces</h4>
+            <p>Espaços inteligentes: cidades, edifícios e ambientes conectados</p>
+          </div>
+        </div>
+        <div class="verticals-photo animate-on-scroll">
+          <img src="assets/time-vr-data.png" alt="Time Brain trabalhando com realidade virtual e dados" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MANIFESTO - STORYTELLING: NOSSA RAZÃO DE SER ====== -->
+  <section class="manifesto-section" aria-label="Manifesto do Brain">
+    <img src="assets/keyvisual-lines.png" alt="" class="decorative-lines-left" aria-hidden="true">
+    <div class="container">
+      <div class="manifesto-block animate-on-scroll">
+        <h2 style="text-align: center; margin-bottom: 32px;">Nosso <span class="text-gradient">Manifesto</span></h2>
+        <blockquote>
+          "Somos um Instituto de Ciência e Tecnologia que une ideias disruptivas a ações. Somos apaixonados por criatividade, inovação e tecnologia. Ajudamos os negócios a evoluírem digitalmente, por meio da implementação de métodos ágeis e programas de inovação."
+        </blockquote>
+        <p class="author">Brain Inovação</p>
+        <div class="manifesto-cta">
+          <a href="solutions.html" class="btn btn-primary btn-glow">Conheça nossas soluções</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== EQUIPE - STORYTELLING: QUEM FAZ ACONTECER ====== -->
+  <section class="section" aria-label="Nossa equipe">
+    <div class="container">
+      <div class="team-layout">
+        <div class="team-photo animate-on-scroll">
+          <img src="assets/equipe-sorrindo.png" alt="Equipe Brain colaborando em ambiente de inovação" loading="lazy">
+        </div>
+        <div class="team-content animate-on-scroll">
+          <h2>Quem faz a <span class="text-gradient">inovação acontecer</span></h2>
+          <p class="lead-text" style="margin-bottom: 24px;">
+            Somos Brainers. Mentes conectadas, inquietas e movidas por problemas reais. No Brain, trabalhamos em squads multidisciplinares que unem profissionais de tecnologia, negócios e design para transformar ideias em ações concretas.
+          </p>
+          <div class="team-stats">
+            <div class="stat-item">
+              <div class="stat-number">150+</div>
+              <div class="stat-label">Profissionais</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">3</div>
+              <div class="stat-label">Escritórios</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">Anywhere</div>
+              <div class="stat-label">Office</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CTA FINAL ====== -->
+  <section class="cta-section" aria-label="Call to action">
+    <div class="container" style="position: relative; z-index: 2;">
+      <h2>Pronto para inovar?</h2>
+      <p>Descubra como o Brain pode transformar o seu negócio com tecnologia e inovação.</p>
+      <a href="solutions.html" class="btn btn-white">Conheça nossas soluções</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ====== FOOTER ====== -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/brain-logo-fullcolor.png" alt="Brain Inovação" class="logo-img" width="140" height="36">
+        <p>Instituto de Ciência e Tecnologia. Inovando com propósito desde a fundação pela Algar Telecom.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <a href="index.html">Home</a>
+        <a href="solutions.html">Soluções</a>
+        <a href="careers.html">Carreiras</a>
+      </div>
+      <div class="footer-col">
+        <h4>Escritórios</h4>
+        <a href="#">Uberlândia, MG</a>
+        <a href="#">São Paulo, SP</a>
+        <a href="#">Recife, PE</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <a href="mailto:contato@inovacaobrain.com.br">contato@inovacaobrain.com.br</a>
+        <a href="https://inovacaobrain.com.br" target="_blank" rel="noopener">inovacaobrain.com.br</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Brain Inovação. Todos os direitos reservados.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/braininovacao/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+        <a href="https://www.linkedin.com/company/inovacaobrain/" target="_blank" rel="noopener" aria-label="LinkedIn">LI</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ====== ANIMAÇÕES ====== -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const header = document.querySelector('.site-header');
+  window.addEventListener('scroll', function() {
+    if (window.scrollY > 50) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  });
+
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-in');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.animate-on-scroll').forEach(function(el) {
+    observer.observe(el);
+  });
+});
+</script>
 
 </body>
 </html>

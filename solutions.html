@@ -1,396 +1,292 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brain Solutions - Inovação com quem faz na prática</title>
-    <meta name="description" content="Da ideação à escala, transformamos ideias em resultados de negócio. Consultoria, treinamento e transformação ágil para empresas que querem inovar.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soluções — Brain Inovação</title>
+  <meta name="description" content="Soluções Brain: Open Innovation, Programas de Inovação e IoT Multiconnect para transformar negócios digitalmente.">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
-    <!-- =========================================
-         HEADER: NAVEGAÇÃO GLOBAL
-         ========================================= -->
-    <header class="site-header" role="banner">
-        <div class="container">
-            <div class="brand-header">
-                <a href="index.html" aria-label="Brain Inovação - Página Inicial">
-                    <img src="assets/brain-logo-white.png" alt="Brain" class="site-logo">
-                </a>
-                <nav class="nav-links" role="navigation" aria-label="Navegação principal">
-                    <a href="index.html">Home</a>
-                    <a href="solutions.html" class="active">Solutions</a>
-                    <a href="careers.html">Carreiras</a>
-                </nav>
-                <div class="menu-toggle" aria-label="Abrir menu de navegação" role="button" tabindex="0">
-                    <span></span><span></span><span></span>
-                </div>
-            </div>
-            <div style="margin-left: auto; display: flex; gap: 15px; align-items: center;">
-                <a href="#" class="btn btn-sm btn-yellow">WHATSAPP</a>
-            </div>
+<!-- ====== HEADER ====== -->
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" aria-label="Brain Inovação - Página Inicial">
+      <img src="assets/brain-logo-fullcolor.png" alt="Brain Inovação" class="logo-img" width="180" height="48">
+    </a>
+    <nav class="main-nav" role="navigation" aria-label="Navegação principal">
+      <a href="index.html">Home</a>
+      <a href="solutions.html" class="active">Soluções</a>
+      <a href="careers.html">Carreiras</a>
+      <a href="#contato" class="nav-cta">Fale Conosco</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu" onclick="document.querySelector('.main-nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <!-- ====== HERO SOLUTIONS - STORYTELLING: CONSULTORIA B2B ====== -->
+  <section class="solutions-hero" aria-label="Apresentação das soluções">
+    <img src="assets/cabos-entrelacados.png" alt="" class="decorative-lines" aria-hidden="true">
+    <div class="container">
+      <!-- Cabeçalho Monolítico: Marca mãe + SOLUTIONS -->
+      <div class="monolith animate-on-scroll" style="margin-bottom: 48px;">
+        <img src="assets/brain-logo-fullcolor.png" alt="Brain" class="monolith-logo" width="160" height="64">
+        <div class="monolith-divider"></div>
+        <span class="monolith-text">Solutions</span>
+      </div>
+
+      <div class="solutions-hero-grid">
+        <div class="hero-content">
+          <h1>Soluções que <span class="text-gradient">aceleram</span> a transformação</h1>
+          <p class="hero-lead">
+            O Brain atua como um Instituto de Ciência e Tecnologia, oferecendo soluções que conectam inovação a resultados. Nossos programas de Open Innovation e IoT Multiconnect transformam desafios em oportunidades reais de crescimento.
+          </p>
         </div>
-    </header>
-
-    <!-- =========================================
-         MAIN CONTENT
-         ========================================= -->
-    <main id="main-content">
-
-        <!-- 1. ESTRUTURA MONOLÍTICA DE MARCA + HERO -->
-        <section class="section-blue" style="padding: 60px 0 80px 0;" aria-labelledby="solutions-heading">
-            <div class="container">
-                <div class="col-3">
-                    <div class="monolithic-header" style="margin-bottom: 40px;">
-                        <img src="assets/brain-logo-white.png" alt="Brain" class="mono-logo">
-                        <div class="mono-spacer"></div>
-                        <span class="mono-vertical">SOLUTIONS</span>
-                    </div>
-
-                    <h1 id="solutions-heading">
-                        Somos a frente de consultoria, treinamento e transformação ágil que ajuda negócios a se desenvolverem digitalmente.
-                    </h1>
-                    <p style="font-size: 20px; max-width: 650px;">
-                        Sua empresa tem o desafio de criar novas fontes de receita, aumentar a eficiência, explorar novas linhas de negócio ou desenvolver projetos de grande impacto? Da ideação à escala, transformamos ideias em resultados de negócio.
-                    </p>
-                    <div style="margin-top: 30px;">
-                        <a href="#" class="btn btn-white btn-lg">FALE CONOSCO HOJE VIA WHATSAPP</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 2. SEÇÃO: COMO PODEMOS AJUDAR -->
-        <section class="section" style="text-align: center;" aria-labelledby="services-heading">
-            <div class="container">
-                <div class="col-3">
-                    <span class="section-label">Nosso portfólio</span>
-                    <h2 id="services-heading">Como podemos ajudar sua empresa a inovar?</h2>
-                    <p style="max-width: 650px; margin: 0 auto; color: var(--cinza-claro);">
-                        O Brain Solutions possui um amplo portfólio de serviços desde treinamentos a consultoria especializada com objetivo de auxiliar todo processo de inovação da sua empresa.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. SERVIÇOS POR CATEGORIA -->
-        <section class="section-sm" style="padding-bottom: 40px;" aria-labelledby="estrategia-heading">
-            <div class="container">
-                <div class="col-3">
-                    <h3 id="estrategia-heading" class="text-yellow" style="font-size: 28px; margin-bottom: 25px;">Estratégia</h3>
-                    <div class="services-grid">
-                        <div class="service-card">
-                            <h4 class="service-title">Mapeamento de tendências</h4>
-                            <p class="service-desc">Análise de tendências tecnológicas e de comportamento do cliente para antecipar o mercado.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Roadmap estratégico de inovação</h4>
-                            <p class="service-desc">Caminho estruturado e cronogramado para a transformação digital da sua organização.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Gestão de Portfólio</h4>
-                            <p class="service-desc">Priorização inteligente de projetos com base em ROI, risco e alinhamento estratégico.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Assessment de Inovação</h4>
-                            <p class="service-desc">Diagnóstico completo da maturidade de inovação da sua empresa com plano de ação.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-sm" style="padding-top: 20px; padding-bottom: 40px;" aria-labelledby="cultura-heading">
-            <div class="container">
-                <div class="col-3">
-                    <h3 id="cultura-heading" class="text-green" style="font-size: 28px; margin-bottom: 25px;">Cultura</h3>
-                    <div class="services-grid">
-                        <div class="service-card">
-                            <h4 class="service-title">Treinamento e Capacitações</h4>
-                            <p class="service-desc">Formação prática em Design Thinking, Scrum, Kanban e metodologias ágeis.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Programas de Intraempreendedorismo</h4>
-                            <p class="service-desc">Ative a inovação de dentro para fora. Programas internos que geram novos negócios.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Programas de Experimentação</h4>
-                            <p class="service-desc">Ambiente controlado para testar hipóteses, validar protótipos e aprender rápido.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Imersão Ágil</h4>
-                            <p class="service-desc">Imersões intensivas para transformar a mentalidade da sua equipe em ciclos curtos.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Eventos de Inovação</h4>
-                            <p class="service-desc">Hackathons, Brain Talks e eventos com parceiros para conectar ecossistemas.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-sm" style="padding-top: 20px; padding-bottom: 40px;" aria-labelledby="crescimento-heading">
-            <div class="container">
-                <div class="col-3">
-                    <h3 id="crescimento-heading" class="text-blue" style="font-size: 28px; margin-bottom: 25px;">Crescimento</h3>
-                    <div class="services-grid">
-                        <div class="service-card">
-                            <h4 class="service-title">Programa de Open Innovation</h4>
-                            <p class="service-desc">Conecte sua empresa a startups, universidades e parceiros estratégicos do ecossistema.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Desenvolvimento de Produtos e Serviços</h4>
-                            <p class="service-desc">Do conceito ao lançamento. IoT, 5G, Cloud e Edge Computing na prática.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Criação de ICT</h4>
-                            <p class="service-desc">Instituições de Ciência e Tecnologia para pesquisa aplicada e inovação contínua.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Validação e Aceleração de Ideias</h4>
-                            <p class="service-desc">Processos estruturados para validar hipóteses e acelerar o time-to-market.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Criação de CVC ou CVB</h4>
-                            <p class="service-desc">Corporate Venture Capital e Corporate Venture Builder para investimento estratégico.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-sm" style="padding-top: 20px; padding-bottom: 80px;" aria-labelledby="governanca-heading">
-            <div class="container">
-                <div class="col-3">
-                    <h3 id="governanca-heading" style="font-size: 28px; margin-bottom: 25px;">Governança</h3>
-                    <div class="services-grid">
-                        <div class="service-card">
-                            <h4 class="service-title">Implantação de Métodos Ágeis</h4>
-                            <p class="service-desc">Transformação cultural com Scrum, Kanban e Lean aplicado aos processos de negócio.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Governança Ágil (OKR e VMO)</h4>
-                            <p class="service-desc">Estrutura de governança com objetivos, resultados-chave e Value Management Office.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Implantação de P&amp;D</h4>
-                            <p class="service-desc">Estruturação de departamentos de Pesquisa e Desenvolvimento com métricas claras.</p>
-                        </div>
-                        <div class="service-card">
-                            <h4 class="service-title">Definição de Estrutura e Papéis no Ágil</h4>
-                            <p class="service-desc">Mapeamento de papéis, responsabilidades e fluxos para equipes de alta performance.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. CASOS DE SUCESSO QUANTIFICADOS -->
-        <section class="section section-alt" aria-labelledby="cases-heading">
-            <div class="container">
-                <div class="col-3" style="text-align: center; margin-bottom: 50px;">
-                    <span class="section-label">Resultados reais</span>
-                    <h2 id="cases-heading">Casos de Sucesso Quantificados</h2>
-                    <p style="max-width: 600px; margin: 0 auto; color: var(--cinza-claro);">
-                        Validação real de projetos de IoT, 5G, Cloud e inovação aberta. Números que comprovam a excelência do Brain no mercado.
-                    </p>
-                </div>
-
-                <div class="col-1">
-                    <div class="stat-block">
-                        <span class="stat-number">35%</span>
-                        <span class="stat-label">Aumento de eficiência operacional em indústrias após implementação de IoT</span>
-                    </div>
-                </div>
-
-                <div class="col-1">
-                    <div class="stat-block">
-                        <span class="stat-number">10x</span>
-                        <span class="stat-label">Aceleração no time-to-market de novos produtos digitais com Labs Ágeis</span>
-                    </div>
-                </div>
-
-                <div class="col-1">
-                    <div class="stat-block">
-                        <span class="stat-number">120+</span>
-                        <span class="stat-label">Projetos de Inovação Aberta e Intraempreendedorismo entregados</span>
-                    </div>
-                </div>
-
-                <div class="col-3" style="margin-top: 40px; text-align: center;">
-                    <p class="text-muted-dark" style="font-size: var(--font-size-sm);">
-                        Entre nossos clientes: Raymundo da Fonte, Inpress Porter Novelli, Cisco, Sebrae, Algar Telecom e dezenas de outras empresas.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 5. DEPOIMENTOS -->
-        <section class="section" aria-labelledby="depoimentos-heading">
-            <div class="container">
-                <div class="col-3" style="margin-bottom: 40px;">
-                    <span class="section-label">O que dizem sobre nós</span>
-                    <h2 id="depoimentos-heading">Voz de quem confia</h2>
-                </div>
-
-                <div class="col-2">
-                    <div class="card" style="border-left: 4px solid var(--amarelo-destaque);">
-                        <p style="font-style: italic; font-size: var(--font-size-md); margin-bottom: 20px;">
-                            "Desenvolvemos toda uma nova metodologia, toda uma parte de inovação. O Brain trouxe uma visão que mudou completamente a forma como a gente pensa o futuro da empresa."
-                        </p>
-                        <p style="font-weight: 600; color: var(--verde-tech); margin-bottom: 4px;">Ana Domingues</p>
-                        <p style="font-size: var(--font-size-sm); color: var(--cinza-claro);">Diretora Executiva da Inpress Porter Novelli</p>
-                    </div>
-                </div>
-
-                <div class="col-1" style="display: flex; align-items: center;">
-                    <a href="#" class="btn btn-primary btn-lg" style="width: 100%;">FALE COM UM CONSULTOR</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- 6. FORMULÁRIO CONSULTIVO INTELIGENTE (Alta Conversão) -->
-        <section class="section section-alt" aria-labelledby="form-heading">
-            <div class="container">
-                <div class="col-1" style="display: flex; flex-direction: column; justify-content: center;">
-                    <span class="section-label">Diagnóstico gratuito</span>
-                    <h2 id="form-heading">Vamos iniciar a inovação da sua empresa?</h2>
-                    <p style="color: var(--cinza-claro);">
-                        Quer simplificar o complexo e focar no que realmente importa? Preencha os campos abaixo e nossos especialistas entrarão em contato para desenhar a jornada de inovação da sua empresa.
-                    </p>
-                    <ul class="scan-list" style="margin-top: 20px;">
-                        <li>Resposta em até 2 dias úteis</li>
-                        <li>Diagnóstico inicial sem compromisso</li>
-                        <li>Plano de ação personalizado</li>
-                    </ul>
-                </div>
-
-                <div class="col-2">
-                    <form class="consult-form" aria-label="Formulário de contato consultivo">
-                        <div class="form-inner">
-                            <div class="form-group full-width">
-                                <label for="dor-inovacao">Qual o maior desafio de inovação na sua empresa hoje?</label>
-                                <select id="dor-inovacao" required>
-                                    <option value="" disabled selected>Selecione o desafio principal...</option>
-                                    <option value="cultura">Falta de cultura ágil e inovadora internamente</option>
-                                    <option value="receita">Dificuldade em gerar novas fontes de receita</option>
-                                    <option value="tecnologia">Tecnologia legada travando o crescimento</option>
-                                    <option value="estrategia">Falta de visão estratégica de longo prazo</option>
-                                    <option value="eficiencia">Processos ineficientes e custo operacional alto</option>
-                                    <option value="equipe">Equipe desmotivada ou sem mentalidade inovadora</option>
-                                    <option value="outro">Outro desafio (descreva abaixo)</option>
-                                </select>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="setor">Em qual setor sua empresa atua?</label>
-                                <select id="setor" required>
-                                    <option value="" disabled selected>Selecione seu setor...</option>
-                                    <option value="industria">Indústria 4.0</option>
-                                    <option value="agro">Agronegócio</option>
-                                    <option value="financeiro">Setor Financeiro / Fintechs</option>
-                                    <option value="saude">Saúde</option>
-                                    <option value="smart">Smart Spaces / Cidades Inteligentes</option>
-                                    <option value="smb">Pequenos e Médios Negócios</option>
-                                    <option value="outro">Outro</option>
-                                </select>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="tamanho">Qual o tamanho da sua empresa?</label>
-                                <select id="tamanho" required>
-                                    <option value="" disabled selected>Selecione...</option>
-                                    <option value="pequena">Até 50 colaboradores</option>
-                                    <option value="media">50 a 500 colaboradores</option>
-                                    <option value="grande">500 a 5.000 colaboradores</option>
-                                    <option value="multinacional">Acima de 5.000 colaboradores</option>
-                                </select>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="nome">Seu nome completo</label>
-                                <input type="text" id="nome" name="nome" placeholder="Ex: João Silva" required>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="email">E-mail corporativo</label>
-                                <input type="email" id="email" name="email" placeholder="joao@suaempresa.com.br" required>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="telefone">Telefone</label>
-                                <input type="tel" id="telefone" name="telefone" placeholder="+55 (11) 99999-9999">
-                            </div>
-
-                            <div class="form-group">
-                                <label for="empresa">Nome da empresa</label>
-                                <input type="text" id="empresa" name="empresa" placeholder="Sua empresa" required>
-                            </div>
-
-                            <div class="form-group full-width">
-                                <label for="detalhes">Conte um pouco mais sobre o seu desafio (opcional)</label>
-                                <textarea id="detalhes" name="detalhes" placeholder="Descreva brevemente o que sua empresa precisa..."></textarea>
-                            </div>
-
-                            <div class="form-submit">
-                                <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
-                                    SOLICITAR DIAGNÓSTICO GRATUITO
-                                </button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- =========================================
-         FOOTER
-         ========================================= -->
-    <footer class="site-footer" role="contentinfo">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <img src="assets/brain-logo-white.png" alt="Brain" class="site-logo">
-                    <p>Centro de Inovação em Negócios Digitais. Parte do Grupo Algar. Fundado em 2017.</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Solutions</h4>
-                    <ul>
-                        <li><a href="#estrategia-heading">Estratégia</a></li>
-                        <li><a href="#cultura-heading">Cultura</a></li>
-                        <li><a href="#crescimento-heading">Crescimento</a></li>
-                        <li><a href="#governanca-heading">Governança</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Institucional</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="careers.html">Carreiras</a></li>
-                        <li><a href="#">Contato</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Brain Inovação. Todos os direitos reservados. Powered by Algar Telecom.</p>
-            </div>
+        <div class="hero-3d-scene">
+          <img src="assets/icon-rocket-3d.png" alt="Inovação acelerando negócios" class="icon-3d-large" style="width: 280px; height: 280px;" aria-hidden="true">
         </div>
-    </footer>
+      </div>
+    </div>
+  </section>
 
-    <script>
-        document.querySelector('.menu-toggle').addEventListener('click', function() {
-            document.querySelector('.nav-links').classList.toggle('open');
-        });
-    </script>
+  <!-- ====== SERVIÇOS - STORYTELLING: COMO RESOLVEMOS ====== -->
+  <section class="section" aria-label="Nossos serviços">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>Nossos <span class="text-gradient">Serviços</span></h2>
+        <p class="lead-text">Três áreas de atuação que cobrem toda a jornada de inovação</p>
+      </div>
+      <div class="services-3d-grid">
+        <div class="service-card-v2 animate-on-scroll">
+          <div class="service-icon-wrapper">
+            <img src="assets/icon-globe-3d.png" alt="Open Innovation" class="service-icon">
+          </div>
+          <h3>Open Innovation</h3>
+          <p>Conectamos grandes empresas a startups, universidades e centros de pesquisa para resolver desafios reais com soluções inovadoras.</p>
+        </div>
+        <div class="service-card-v2 animate-on-scroll">
+          <div class="service-icon-wrapper">
+            <img src="assets/icon-rocket-3d.png" alt="Programas de Inovação" class="service-icon">
+          </div>
+          <h3>Programas de Inovação</h3>
+          <p>Design, gestão e execução de programas que aceleram a transformação digital e geram impacto concreto nos negócios.</p>
+        </div>
+        <div class="service-card-v2 animate-on-scroll">
+          <div class="service-icon-wrapper">
+            <img src="assets/icon-iot-3d.png" alt="IoT Multiconnect" class="service-icon">
+          </div>
+          <h3>IoT Multiconnect</h3>
+          <p>Plataforma de conectividade IoT que integra dispositivos, sensores e aplicações para monitoramento e automação em tempo real.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== OPEN INNOVATION DETALHADO - STORYTELLING: O PROCESSO ====== -->
+  <section class="section section-alt" aria-label="Open Innovation em detalhe">
+    <div class="container">
+      <div class="iot-grid">
+        <div class="animate-on-scroll">
+          <h2 style="margin-bottom: 24px;">Open <span class="text-gradient">Innovation</span></h2>
+          <p class="lead-text" style="margin-bottom: 32px;">
+            A Inovação Aberta é a estratégia que usamos para conectar empresas a um ecossistema de inovação. Criamos programas personalizados que desafiam o mercado, conectam soluções e geram resultados mensuráveis.
+          </p>
+          <div class="iot-features">
+            <div class="iot-feature">
+              <div class="iot-feature-icon">1</div>
+              <div>
+                <h4>Mapeamento de Desafios</h4>
+                <p>Identificamos os pontos de dor e oportunidades de inovação dentro da sua operação</p>
+              </div>
+            </div>
+            <div class="iot-feature">
+              <div class="iot-feature-icon">2</div>
+              <div>
+                <h4>Conexão com Startups</h4>
+                <p>Selecionamos e conectamos as melhores soluções inovadoras do ecossistema</p>
+              </div>
+            </div>
+            <div class="iot-feature">
+              <div class="iot-feature-icon">3</div>
+              <div>
+                <h4>Execução e Escala</h4>
+                <p>Acompanhamos a implementação e garantimos que a inovação gere resultado real</p>
+              </div>
+            </div>
+            <div class="iot-feature">
+              <div class="iot-feature-icon">4</div>
+              <div>
+                <h4>Parceria com Universidades</h4>
+                <p>Acesso a pesquisa aplicada e talentos acadêmicos para projetos de alta complexidade</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="photo-container animate-on-scroll" style="height: 450px;">
+          <img src="assets/time-tech-collab.png" alt="Time Brain trabalhando com inovação e tecnologia" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CASOS DE SUCESSO - STORYTELLING: RESULTADOS REAIS ====== -->
+  <section class="section cases-section" aria-label="Casos de sucesso">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>Casos de <span class="text-gradient">Sucesso</span></h2>
+        <p class="lead-text">Resultados que falam por si</p>
+      </div>
+      <div class="cases-grid">
+        <div class="case-card glass-card animate-on-scroll">
+          <div class="case-number">35%</div>
+          <h4>Aumento de eficiência operacional</h4>
+          <p>Programa de inovação que reduziu custos operacionais de uma empresa do agronegócio com soluções IoT.</p>
+        </div>
+        <div class="case-card glass-card animate-on-scroll">
+          <div class="case-number">10x</div>
+          <h4>Aceleração de processos</h4>
+          <p>Transformação digital que reduziu de meses para semanas o tempo de validação de novos produtos.</p>
+        </div>
+        <div class="case-card glass-card animate-on-scroll">
+          <div class="case-number">120+</div>
+          <h4>Projetos realizados</h4>
+          <p>Mais de 120 projetos de inovação entregues em verticais como indústria, saúde e smart spaces.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== IoT MULTICONNECT ====== -->
+  <section class="section section-alt" aria-label="IoT Multiconnect">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2>IoT <span class="text-gradient">Multiconnect</span></h2>
+        <p class="lead-text">Conectividade inteligente para qualquer cenário</p>
+      </div>
+      <div class="grid-2" style="max-width: 800px; margin: 0 auto;">
+        <div class="glass-card animate-on-scroll" style="text-align: center; padding: 32px;">
+          <div class="icon-3d-wrapper" style="width: 100px; height: 100px;">
+            <img src="assets/icon-iot-3d.png" alt="Conectividade" class="icon-3d" style="width: 70px; height: 70px;">
+          </div>
+          <h4>Conectividade</h4>
+          <p style="font-size: 14px; color: var(--color-text-light); margin-top: 8px;">Cobertura multi-technology: 5G, 4G, LTE-M e NB-IoT em uma única plataforma</p>
+        </div>
+        <div class="glass-card animate-on-scroll" style="text-align: center; padding: 32px;">
+          <div class="icon-3d-wrapper" style="width: 100px; height: 100px;">
+            <img src="assets/icon-cloud-3d.png" alt="Plataforma" class="icon-3d" style="width: 70px; height: 70px;">
+          </div>
+          <h4>Plataforma</h4>
+          <p style="font-size: 14px; color: var(--color-text-light); margin-top: 8px;">Gestão centralizada de dispositivos, monitoramento em tempo real e integração com sistemas</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FORMULÁRIO INTELIGENTE - STORYTELLING: VAMOS COMEÇAR ====== -->
+  <section class="form-section" id="contato" aria-label="Formulário de contato B2B">
+    <div class="container" style="position: relative; z-index: 2;">
+      <h2>Quer inovar com a gente?</h2>
+      <p class="lead-text">
+        Conte para nós sobre o seu desafio. Vamos desenhar juntos a solução ideal para o seu negócio.
+      </p>
+      <form class="form-b2b" action="#" method="POST">
+        <div class="form-group">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+        </div>
+        <div class="form-group">
+          <label for="empresa">Empresa</label>
+          <input type="text" id="empresa" name="empresa" placeholder="Nome da sua empresa" required>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail corporativo</label>
+          <input type="email" id="email" name="email" placeholder="seu@empresa.com" required>
+        </div>
+        <div class="form-group">
+          <label for="segmento">Segmento de atuação</label>
+          <select id="segmento" name="segmento">
+            <option value="">Selecione o segmento</option>
+            <option value="agro">Agro</option>
+            <option value="industria">Indústria 4.0</option>
+            <option value="saude">Saúde</option>
+            <option value="empreendedorismo">Empreendedorismo</option>
+            <option value="smart-spaces">Smart Spaces</option>
+            <option value="outro">Outro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="desafio">Qual é o maior desafio de inovação da sua empresa?</label>
+          <textarea id="desafio" name="desafio" placeholder="Descreva brevemente seu desafio..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Enviar e conversar com nossos especialistas</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ====== FOOTER ====== -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/brain-logo-fullcolor.png" alt="Brain Inovação" class="logo-img" width="140" height="36">
+        <p>Instituto de Ciência e Tecnologia. Inovando com propósito desde a fundação pela Algar Telecom.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <a href="index.html">Home</a>
+        <a href="solutions.html">Soluções</a>
+        <a href="careers.html">Carreiras</a>
+      </div>
+      <div class="footer-col">
+        <h4>Escritórios</h4>
+        <a href="#">Uberlândia, MG</a>
+        <a href="#">São Paulo, SP</a>
+        <a href="#">Recife, PE</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <a href="mailto:contato@inovacaobrain.com.br">contato@inovacaobrain.com.br</a>
+        <a href="https://inovacaobrain.com.br" target="_blank" rel="noopener">inovacaobrain.com.br</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Brain Inovação. Todos os direitos reservados.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/braininovacao/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+        <a href="https://www.linkedin.com/company/inovacaobrain/" target="_blank" rel="noopener" aria-label="LinkedIn">LI</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const header = document.querySelector('.site-header');
+  window.addEventListener('scroll', function() {
+    if (window.scrollY > 50) header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+  });
+
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) entry.target.classList.add('animate-in');
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.animate-on-scroll').forEach(function(el) {
+    observer.observe(el);
+  });
+});
+</script>
 
 </body>
 </html>
