@@ -131,8 +131,8 @@
         <h2>Verticais de Negócio</h2>
         <p class="lead-text-v8">Soluções adaptadas para os principais setores da economia brasileira</p>
       </div>
-      <div class="verticals-layout-v8">
-        <div class="verticals-photo-v8 animate-on-scroll">
+      <div class="verticals-layout-v8 animate-on-scroll">
+        <div class="verticals-photo-v8">
           <img src="assets/equipe-sorrindo.png" alt="Equipe Brain colaborando em inovação">
         </div>
         <div class="verticals-grid-v8">
@@ -195,11 +195,11 @@
   <!-- ====== QUEM SOMOS ====== -->
   <section class="section section-v8" aria-label="Nossa equipe">
     <div class="container">
-      <div class="team-layout-v8">
-        <div class="team-photo-v8 animate-on-scroll">
+      <div class="team-layout-v8 animate-on-scroll">
+        <div class="team-photo-v8">
           <img src="assets/equipe-sorrindo.png" alt="Equipe Brain colaborando em ambiente de inovação">
         </div>
-        <div class="team-content-v8 animate-on-scroll">
+        <div class="team-content-v8">
           <p class="section-label">Quem somos</p>
           <h2>Mentes conectadas, inquietas</h2>
           <p class="body-text">
@@ -280,83 +280,145 @@ document.addEventListener('DOMContentLoaded', function() {
     header.classList.toggle('scrolled', window.scrollY > 50);
   });
 
-  // Typewriter effect - rápido e completo
+  // Typewriter effect - ritmo real de digitação
   const typewriterEl = document.querySelector('.typewriter-text');
   if (typewriterEl) {
     const text = typewriterEl.textContent;
     typewriterEl.textContent = '';
+    typewriterEl.style.borderRight = '2px solid #006EE6';
     let i = 0;
+    let cursorVisible = true;
     function typeChar() {
       if (i < text.length) {
         typewriterEl.textContent += text.charAt(i);
         i++;
-        setTimeout(typeChar, 25);
+        // Ritmo variável: 60ms por letra (velocidade real de digitação)
+        setTimeout(typeChar, 60);
+      } else {
+        // Após completar, pisca o cursor 3 vezes e remove
+        let blinks = 0;
+        function blinkCursor() {
+          if (blinks >= 6) {
+            typewriterEl.style.borderRight = 'none';
+            return;
+          }
+          cursorVisible = !cursorVisible;
+          typewriterEl.style.borderRight = cursorVisible ? '2px solid #006EE6' : '2px solid transparent';
+          blinks++;
+          setTimeout(blinkCursor, 400);
+        }
+        setTimeout(blinkCursor, 500);
       }
     }
-    setTimeout(typeChar, 200);
+    setTimeout(typeChar, 600);
   }
 
-  // Scroll reveal - animação suave de entrada
+  // Scroll reveal REAL - Observer com truque de rootMargin para forcar disparo inicial
   const observer = new IntersectionObserver(function(entries) {
     entries.forEach(function(entry) {
       if (entry.isIntersecting) {
-        const delay = entry.target.dataset.stagger || 0;
-        setTimeout(function() {
-          entry.target.classList.add('animate-in');
-        }, delay);
-        observer.unobserve(entry.target);
+        const el = entry.target;
+        el.classList.remove('animate-hidden');
+        el.classList.add('animate-in');
+        el.classList.remove('animate-on-scroll');
       }
     });
-  }, { threshold: 0.12, rootMargin: '0px 0px -5px 0px' });
+  }, { threshold: 0, rootMargin: '-50px 0px' });
 
   document.querySelectorAll('.animate-on-scroll').forEach(function(el) {
     const parent = el.closest('.pillar-grid-v8, .verticals-grid-v8, .services-grid-v8, .benefits-grid-v8, .timeline-v8, .diversity-grid-v8, .offices-grid-v8, .culture-grid-v8, .cases-grid-v8, .innovation-process-v8');
     if (parent) {
       const siblings = parent.querySelectorAll('.animate-on-scroll');
       const idx = Array.from(siblings).indexOf(el);
-      el.dataset.stagger = idx * 100;
+      el.dataset.stagger = idx * 150;
+    } else {
+      el.dataset.stagger = '0';
     }
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight) {
-      setTimeout(function() {
-        el.classList.add('animate-in');
-      }, (el.dataset.stagger || 0));
+    var rect = el.getBoundingClientRect();
+    if (rect.top > window.innerHeight) {
+      el.classList.add('animate-hidden');
     }
     observer.observe(el);
   });
 
-  // Counter animation for stats
+  // Contador de stats - animação REAL e lenta (1.2s total)
   const statObserver = new IntersectionObserver(function(entries) {
     entries.forEach(function(entry) {
       if (entry.isIntersecting) {
         const el = entry.target;
         const target = parseInt(el.dataset.target);
         if (!target) return;
-        let current = 0;
-        const step = Math.ceil(target / 40);
-        const interval = setInterval(function() {
-          current += step;
-          if (current >= target) {
-            current = target;
-            clearInterval(interval);
-          }
+        const duration = 1200; // 1.2 segundos para o contador
+        const startTime = performance.now();
+        
+        function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+        
+        function animateCounter(currentTime) {
+          const elapsed = currentTime - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          const easedProgress = easeOutCubic(progress);
+          const current = Math.round(easedProgress * target);
           el.textContent = current + '+';
-        }, 30);
+          
+          if (progress < 1) {
+            requestAnimationFrame(animateCounter);
+          } else {
+            el.textContent = target + '+';
+          }
+        }
+        requestAnimationFrame(animateCounter);
         statObserver.unobserve(el);
       }
     });
   }, { threshold: 0.5 });
 
   document.querySelectorAll('.stat-number-v8[data-target]').forEach(function(el) {
+    el.textContent = '0+';
     statObserver.observe(el);
   });
 
-  // Parallax on hero background
+  // Contadores de cases/results na Solutions
+  const caseObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = parseInt(el.dataset.target);
+        if (!target) return;
+        const duration = 1500;
+        const startTime = performance.now();
+        
+        function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+        
+        function animateCase(currentTime) {
+          const elapsed = currentTime - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          const easedProgress = easeOutCubic(progress);
+          const current = Math.round(easedProgress * target);
+          el.textContent = current;
+          
+          if (progress < 1) {
+            requestAnimationFrame(animateCase);
+          } else {
+            el.textContent = target;
+          }
+        }
+        requestAnimationFrame(animateCase);
+        caseObserver.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('.case-number-v8[data-target]').forEach(function(el) {
+    el.textContent = '0';
+    caseObserver.observe(el);
+  });
+
+  // Parallax suave no hero background
   window.addEventListener('scroll', function() {
     const parallaxBg = document.querySelector('.hero-parallax-bg');
     if (parallaxBg) {
       const scroll = window.scrollY;
-      parallaxBg.style.transform = 'translateY(' + (scroll * 0.3) + 'px)';
+      parallaxBg.style.transform = 'translateY(' + (scroll * 0.15) + 'px)';
     }
   });
 });

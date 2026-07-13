@@ -293,56 +293,69 @@ document.addEventListener('DOMContentLoaded', function() {
     header.classList.toggle('scrolled', window.scrollY > 50);
   });
 
+  // Scroll reveal - Observer para revelar ao entrar no viewport
+  // Esconde elementos apenas se estao completamente fora do viewport
   const observer = new IntersectionObserver(function(entries) {
     entries.forEach(function(entry) {
       if (entry.isIntersecting) {
-        const delay = entry.target.dataset.stagger || 0;
-        setTimeout(function() {
-          entry.target.classList.add('animate-in');
-        }, delay);
-        observer.unobserve(entry.target);
+        const el = entry.target;
+        el.classList.remove('animate-hidden');
+        el.classList.add('animate-in');
+        el.classList.remove('animate-on-scroll');
       }
     });
-  }, { threshold: 0.12, rootMargin: '0px 0px -5px 0px' });
+  }, { threshold: 0, rootMargin: '-50px 0px' });
 
+  // Adicionar animate-hidden APENAS para elementos completamente fora do viewport
   document.querySelectorAll('.animate-on-scroll').forEach(function(el) {
     const parent = el.closest('.services-grid-v8, .innovation-process-v8, .cases-grid-v8');
     if (parent) {
       const siblings = parent.querySelectorAll('.animate-on-scroll');
       const idx = Array.from(siblings).indexOf(el);
-      el.dataset.stagger = idx * 100;
+      el.dataset.stagger = idx * 150;
+    } else {
+      el.dataset.stagger = '0';
     }
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight) {
-      setTimeout(function() {
-        el.classList.add('animate-in');
-      }, (el.dataset.stagger || 0));
+    var rect = el.getBoundingClientRect();
+    if (rect.top > window.innerHeight) {
+      el.classList.add('animate-hidden');
     }
     observer.observe(el);
   });
 
+  // Contadores de cases - animação REAL com easing
   const counterObserver = new IntersectionObserver(function(entries) {
     entries.forEach(function(entry) {
       if (entry.isIntersecting) {
         const el = entry.target;
         const target = parseInt(el.dataset.target);
         if (!target) return;
-        let current = 0;
-        const step = Math.ceil(target / 40);
-        const interval = setInterval(function() {
-          current += step;
-          if (current >= target) {
-            current = target;
-            clearInterval(interval);
-          }
+        const duration = 1500;
+        const startTime = performance.now();
+        
+        function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+        
+        function animateCase(currentTime) {
+          const elapsed = currentTime - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          const easedProgress = easeOutCubic(progress);
+          const current = Math.round(easedProgress * target);
           el.textContent = current;
-        }, 30);
+          
+          if (progress < 1) {
+            requestAnimationFrame(animateCase);
+          } else {
+            el.textContent = target;
+          }
+        }
+        requestAnimationFrame(animateCase);
         counterObserver.unobserve(el);
       }
     });
   }, { threshold: 0.5 });
 
   document.querySelectorAll('.case-number-v8[data-target]').forEach(function(el) {
+    el.textContent = '0';
     counterObserver.observe(el);
   });
 });

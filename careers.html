@@ -329,30 +329,30 @@ document.addEventListener('DOMContentLoaded', function() {
     header.classList.toggle('scrolled', window.scrollY > 50);
   });
 
+  // Scroll reveal REAL - Observer para scroll + check de viewport no load
   const observer = new IntersectionObserver(function(entries) {
     entries.forEach(function(entry) {
       if (entry.isIntersecting) {
-        const delay = entry.target.dataset.stagger || 0;
-        setTimeout(function() {
-          entry.target.classList.add('animate-in');
-        }, delay);
-        observer.unobserve(entry.target);
+        const el = entry.target;
+        el.classList.remove('animate-hidden');
+        el.classList.add('animate-in');
+        el.classList.remove('animate-on-scroll');
       }
     });
-  }, { threshold: 0.12, rootMargin: '0px 0px -5px 0px' });
+  }, { threshold: 0, rootMargin: '-50px 0px' });
 
   document.querySelectorAll('.animate-on-scroll').forEach(function(el) {
     const parent = el.closest('.culture-grid-v8, .benefits-grid-v8, .offices-grid-v8, .timeline-v8, .diversity-grid-v8');
     if (parent) {
       const siblings = parent.querySelectorAll('.animate-on-scroll');
       const idx = Array.from(siblings).indexOf(el);
-      el.dataset.stagger = idx * 100;
+      el.dataset.stagger = idx * 150;
+    } else {
+      el.dataset.stagger = '0';
     }
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight) {
-      setTimeout(function() {
-        el.classList.add('animate-in');
-      }, (el.dataset.stagger || 0));
+    var rect = el.getBoundingClientRect();
+    if (rect.top > window.innerHeight) {
+      el.classList.add('animate-hidden');
     }
     observer.observe(el);
   });
